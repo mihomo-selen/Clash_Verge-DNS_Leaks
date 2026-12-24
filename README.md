@@ -1,4 +1,4 @@
-![DNS 出口与泄露检测截图](DNS出口泄露检测截图.png)
+![DNS 出口与泄露检测截图](images/dns-leak-detection.png)
 
 # Clash Verge DNS 出口与泄露：原因、区别和处理办法
 
